@@ -21,7 +21,7 @@ Brett Saiki, **Jonas Regehr**, Aditya Kumar, Bill Zorn, Zachary Tatlock<br>
 **Numerical Superoptimization for Library Learning**<br>
 **Jonas Regehr**, Mitch Briles, Zachary Tatlock, Pavel Panchekha<br>
 *Preprint, 2026*<br>
-[Paper](https://arxiv.org/pdf/2603.24812) - [Code](https://github.com/JonasRegehr/growlibm)
+[Paper](https://arxiv.org/abs/2603.24812) - [Code](https://github.com/JonasRegehr/growlibm)
 
 **Target-Aware Implementation of Real Expressions**<br>
 Brett Saiki, Jackson Brough, **Jonas Regehr**, Jesús Ponce, Varun Pradeep, Aditya Akhileshwaran, Zachary Tatlock, Pavel Panchekha<br>
